@@ -8,7 +8,7 @@
 <img width="1920" height="1020" alt="Screenshot 2026-12-23 001245" src="https://github.com/user-attachments/assets/8e5f14d7-7345-4af1-aa46-043c9ffcc9c2" />
 
 ### 3. Main Pantry Dashboard & Shopping List
-<img width="1920" height="1020" alt="Screenshot 2026-12-22 234258" src="https://github.com/user-attachments/assets/8e8f10e4-5967-48bf-99a1-adc6d13dd620" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-23 001048" src="https://github.com/user-attachments/assets/e02f2178-3f47-4494-a60d-e3ae06e9dd09" />
 
 
 A full-stack MERN application to track pantry items, monitor expiry dates in real time, and manage a shared household shopping list.
